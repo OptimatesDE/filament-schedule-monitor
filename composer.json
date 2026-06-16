@@ -1,0 +1,34 @@
+{
+    "name": "optimates-de/filament-schedule-monitor",
+    "description": "Read-only Filament UI for spatie/laravel-schedule-monitor: scheduled task status, run history and descriptions.",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://www.optimates.de",
+    "authors": [
+        {
+            "name": "Optimates GmbH",
+            "email": "hi@optimates.de",
+            "homepage": "https://www.optimates.de",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "filament/filament": "^4.0|^5.0",
+        "spatie/laravel-schedule-monitor": "^3.0|^4.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "OptimatesDE\\FilamentScheduleMonitor\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "OptimatesDE\\FilamentScheduleMonitor\\FilamentScheduleMonitorServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
